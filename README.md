@@ -47,6 +47,7 @@ Table of Contents
 * [The crash course to z/OS pentesting](https://github.com/hacksomeheavymetal/zOS/blob/master/pentesting.md) by [@hacksomeheavymetal](https://github.com/hacksomeheavymetal)
 
 ## [↑](#table-of-contents) Scripts and Tools
+* [Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
 * [TN3270 Clients - X3270](http://x3270.bgp.nu/)
 * [Multipurpose Nmap Scripts](https://github.com/nmap/nmap/tree/master/scripts)
 	* [tn3270-screen.nse](https://nmap.org/nsedoc/scripts/tn3270-screen.html)
